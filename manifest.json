@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-11-27T13:21:12+00:00",
+    "generated_at": "2026-12-02T15:26:29+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24540,
-        "rows": 5798560
+        "package_files": 24541,
+        "rows": 5798618
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -15215,6 +15215,7 @@
         "db/packages/magento/module-out-of-process-payment-methods/0.3.0.csv": "7d022bf13924f22ae5529deaa8df0aad5de1229075a288e7376d7aa173237b05",
         "db/packages/magento/module-out-of-process-payment-methods/0.4.0.csv": "7816e5e845484b66e6b481d56a9a95f5eed3ebe9e5741999d8f9c927159184cd",
         "db/packages/magento/module-out-of-process-payment-methods/0.5.0.csv": "35e74e51080b1ce9e5816573a3314f415e9af5821f392617ec744e2579c48ee3",
+        "db/packages/magento/module-out-of-process-payment-methods/0.6.0.csv": "6de414b41a7cca5d50429740238db86a71166e646bc99d14b218d37ba51e8344",
         "db/packages/magento/module-out-of-process-shipping-methods/1.0.0.csv": "83fd070cd98ba7ce9f81a251f90368baf49c03f12278914ba3c529def036d140",
         "db/packages/magento/module-out-of-process-shipping-methods/1.0.1.csv": "02754dcd9efb06b3dee772f2b7702a5bb65d681f07167ec887fdec2bb29d7ec4",
         "db/packages/magento/module-out-of-process-shipping-methods/1.0.2.csv": "50786d4f64de66b98828307784f5861a2db00beca51aaaf193f277886d5ba301",
