@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-02T15:26:29+00:00",
+    "generated_at": "2026-12-03T04:45:50+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24541,
-        "rows": 5798618
+        "package_files": 24549,
+        "rows": 5799367
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -1979,6 +1979,7 @@
         "db/packages/magento/module-adobe-commerce-events-client/1.22.2.csv": "c0660e46685dd132edb644d26a574f95b62a72c38990f9385df101e08c3eacad",
         "db/packages/magento/module-adobe-commerce-events-client/1.23.0.csv": "31fa4ca652d64d995ecd65d3c921ac748c0e96820ed6521293b20f570dfe5ab1",
         "db/packages/magento/module-adobe-commerce-events-client/1.24.0.csv": "0f908675848d0e3035a12f3f764782379b96bac712d5756478d476eb41095644",
+        "db/packages/magento/module-adobe-commerce-events-client/1.25.0.csv": "2ea2fcf00cf441ed2856d52ea1f32d5297081e81ee1b3a859d18c9b64576aa9e",
         "db/packages/magento/module-adobe-commerce-events-client/1.3.0.csv": "169ccf8e5726c3a66ed17e9077f8039907c9bf9d55a0da0d28528ae3d412ca5d",
         "db/packages/magento/module-adobe-commerce-events-client/1.4.0.csv": "8c9c3dc5044df79dfc9c8b3487aa9292530d02f583b22ba3e30a058563bb75f2",
         "db/packages/magento/module-adobe-commerce-events-client/1.4.1.csv": "ea2003ea7160ad943be4e8b7da70744b7fe212a0d356836b2281993a794e6b9c",
@@ -2016,6 +2017,7 @@
         "db/packages/magento/module-adobe-commerce-events-generator/1.22.2.csv": "6c31e78d0c4d4d842e1c43a4b63918967b14e7ec85dd59f1d165d7067d211a80",
         "db/packages/magento/module-adobe-commerce-events-generator/1.23.0.csv": "fc349ef8302d68bec9a45614a02eb72edd18647849fac080a5c6f9eb15243c24",
         "db/packages/magento/module-adobe-commerce-events-generator/1.24.0.csv": "c9e90c30668d8f3733b2663395a305ff7d36e596286ee64f8962e2aee3caded1",
+        "db/packages/magento/module-adobe-commerce-events-generator/1.25.0.csv": "e87883952dad448bd0aa8c060003f757f7f311bd9d81d5c1de9a1c12140d3e6e",
         "db/packages/magento/module-adobe-commerce-events-generator/1.3.0.csv": "c39224a2815695211cf7552fa7ca46b430ffe225268265983599e2267c586db1",
         "db/packages/magento/module-adobe-commerce-events-generator/1.4.0.csv": "03ed537ef274fa6f8776a025c1163709eb339c1857fd4b44acd2c84c12c41279",
         "db/packages/magento/module-adobe-commerce-events-generator/1.4.1.csv": "2260f44d60aa40adb909ee3274fd9ec14bb43950e78070d2a3fd6fcfb1159fa6",
@@ -2063,6 +2065,7 @@
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.20.0.csv": "da3adb4fccf43ab42cb3a51145f713e85857357b4783506ef711623c500d9e9f",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.21.0.csv": "0d3045967fc3f9650d4d2310303fde3e0e2cb500ae3d3eb7e0f4553135aee797",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.22.0.csv": "51fcc8a6026db25f31335fad56f87951a4d55a85ce92ebc6d4d77534b80b4188",
+        "db/packages/magento/module-adobe-commerce-webhooks-generator/1.23.0.csv": "9e1b8fee67a96e95f3da38011bb75fc31ec64a74412adb9d738561b6f2d0689e",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.3.0.csv": "da64d6753ea2af749cc17b3bbfc7e8226bc83471ebac799370fd4d1a71c3d56d",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.3.1.csv": "a1f677608e8788c50e4a4fa2fdc8733ff1fed19e559e3cafd8afab10bae31b4c",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.4.0.csv": "6a7c906d2f4bf1c7b6d726b2fff050772378f1bcc11d74ab34937d9be448894c",
@@ -2072,6 +2075,7 @@
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.7.0.csv": "9f8dd56ee39b782d44c3f96b3ba2d31670e2512cad3652c8f0b2418655b1cc2d",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.8.0.csv": "4f8f7c04a6990f5a093dd00945b1f8860cf505a64be757c178b504019974a2ca",
         "db/packages/magento/module-adobe-commerce-webhooks-generator/1.9.0.csv": "5bcc62dcd5a08ad0ba796d01de336c2db26d5d7e0c13da6489bb0f5c805b403e",
+        "db/packages/magento/module-adobe-commerce-webhooks-quote/1.23.0.csv": "99ebce39474e6e2686e21e2fc287b1a1f02f559f092b89f85285f42a0e420e16",
         "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.13.0.csv": "ab1590bbd04c67b1c6a3882f71a16058ace8f0ad8187a3981c3ca5d4af303d32",
         "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.14.0.csv": "fb3fbc39140f99fc2c91ef881b674ad25fe28184556c6b1ecc717267a7764bd6",
         "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.15.0.csv": "1f07f5abd77f5cfd43df64c1359c8192c466b5d397f993f512969e4a6c6484d7",
@@ -2083,6 +2087,7 @@
         "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.20.0.csv": "f3f5078fe58a08a5ff3f8a355c676275f1cb03c1132fd2657c9e65dee9948af8",
         "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.21.0.csv": "e832e0c55f6f709def9cc0a722501fdcf441ce91c91c2b8c9ef1976eca93c8c9",
         "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.22.0.csv": "2309c656f6f575807607c3a02e569d94ade0fa8462255d366b11ab48fce89a22",
+        "db/packages/magento/module-adobe-commerce-webhooks-subscriber/1.23.0.csv": "163dbe95d011ba79ee734f917f885d801a834fb9688d598e4596034a4ffa189f",
         "db/packages/magento/module-adobe-commerce-webhooks/1.0.0.csv": "9fad597a0a6716d8f7eb1563b9f0309223db95d6e6b179278e877132f4bea17c",
         "db/packages/magento/module-adobe-commerce-webhooks/1.1.0.csv": "2bfff6323e554a17964d4166e449f703fd6559a3dd325f5a55c2d102f39397be",
         "db/packages/magento/module-adobe-commerce-webhooks/1.10.0.csv": "22a2b036c1635cfaf21ef2657a98e89b8ff75ebb76579673933294c68d177199",
@@ -2101,6 +2106,7 @@
         "db/packages/magento/module-adobe-commerce-webhooks/1.20.0.csv": "38101425c86fba31e4b77b32ddae950c4b23db0797555059c85bd5d561f60cb3",
         "db/packages/magento/module-adobe-commerce-webhooks/1.21.0.csv": "0b195129780b375405975ca906ebc68063ad87e1b3f72ffe1810ac2c9d800fbd",
         "db/packages/magento/module-adobe-commerce-webhooks/1.22.0.csv": "5f204bd7360c57f9a15e1527d960695a597b658b88df672876b41d389bef5e28",
+        "db/packages/magento/module-adobe-commerce-webhooks/1.23.0.csv": "860b7fd3b81f37cef94d131b2c1708235b0e488a332cbc27288c664683d9c4ee",
         "db/packages/magento/module-adobe-commerce-webhooks/1.3.0.csv": "ced443658b8345c2134551c24af2eb40009dd3b6b0831d96afa044b08c792113",
         "db/packages/magento/module-adobe-commerce-webhooks/1.3.1.csv": "110e961781d0e0dc123e6f06d522029b491b97b68781d4c3223e10fe66a2d37a",
         "db/packages/magento/module-adobe-commerce-webhooks/1.4.0.csv": "b56dc8cb8f76700256b267d7f4825aaf8c796cadb847e7ef978ae19a947c29c7",
@@ -19175,6 +19181,7 @@
         "db/packages/magento/module-saas-commerce-eventing-common/1.5.0.csv": "b4a3924c5c368ed6853ac6abdfb81f19e801706db9eb66c007c511be99adc4c7",
         "db/packages/magento/module-saas-commerce-eventing-common/1.6.0.csv": "433f1283f4c83bbb2e38bbe483928758afc976cdc52ee031430b5a6891a0e3be",
         "db/packages/magento/module-saas-commerce-eventing-common/1.6.1.csv": "46378f9f39c5b9ec387d434f5ab88555e4a7bbf6a8954064f69aed0493c095e9",
+        "db/packages/magento/module-saas-commerce-eventing-common/1.6.2.csv": "81dfb937b0e159939aa3596cb927443bfb370f30a9996511c13fd0f193041e4d",
         "db/packages/magento/module-saas-commerce-eventing-demo/1.0.0.csv": "61d9701aa42c35a973e27c47e848cbda5dbf69e83fe1625633b3de96eb5d9405",
         "db/packages/magento/module-saas-commerce-eventing-demo/1.0.1.csv": "76cb6c08d1ade2e7a8e0b3ede9b0e6fe1b521d1537f877653467b9dec18cf2d7",
         "db/packages/magento/module-saas-commerce-eventing-demo/1.0.2.csv": "d396abda18284fa66238e285b41e43b97ac0d53cfb1eb3c2432ff0f4954f82fc",
@@ -19191,6 +19198,7 @@
         "db/packages/magento/module-saas-commerce-eventing-demo/1.5.0.csv": "5d5e9d0e083dbd40dd6770dfdb7a0cf7e9824a678359c03e37ee4f9a28472995",
         "db/packages/magento/module-saas-commerce-eventing-demo/1.6.0.csv": "3532f0797e2c9895f59178da44b64c109e604bcdec7904c70f9be7d6b5a8eaac",
         "db/packages/magento/module-saas-commerce-eventing-demo/1.6.1.csv": "93c5ac208017f26e9036ef022610c2fe75e1cacf95c20f88bbcee67bf7bd132c",
+        "db/packages/magento/module-saas-commerce-eventing-demo/1.6.2.csv": "ffaf1ad51b6f7c4434fa553e4c466b654bd656655071906c7318235123f94707",
         "db/packages/magento/module-saas-common/101.0.0.csv": "4e4dbd69b35001a72aa8f01b9c5794e0079bf4e7c08a66b5892e6e64ec5817e9",
         "db/packages/magento/module-saas-common/101.1.0.csv": "85a71430d05090ea38290535c8d4635336d33408e5e0975adaec7eaab640337e",
         "db/packages/magento/module-saas-common/101.2.0.csv": "3b132229e97ed56fbd76de8acfc46d8250b520a2aef2b7da84d3859b5e90f965",
