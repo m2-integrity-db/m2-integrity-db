@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-03T18:04:15+00:00",
+    "generated_at": "2026-12-07T15:40:46+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24550,
-        "rows": 5800114
+        "package_files": 24556,
+        "rows": 5800234
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -11385,6 +11385,7 @@
         "db/packages/magento/module-graph-ql-server/1.0.2.csv": "39d6724e95bca3ba5c5ac1c6ac31d95bb7d171034284c2a4057d0f460755cf72",
         "db/packages/magento/module-graph-ql-server/1.0.3.csv": "dc9cd1a769a90c18af7e29c4fb744ee5493be40a3ec5ebf85d5cda4eb3178faf",
         "db/packages/magento/module-graph-ql-server/1.0.4.csv": "00c2816f508c86d36bc645cb67d5e87c9f6965c2ff5555d476cc46238bcfaab0",
+        "db/packages/magento/module-graph-ql-server/1.0.5.csv": "f237e56c3b3b7c33c709b612a8f43e711007b1c95db960a42f92dc4444cb31ca",
         "db/packages/magento/module-graph-ql/100.3.0.csv": "6737826b5e5315973d647930645cb614866269fa2eb52a9fd4e5828370711ada",
         "db/packages/magento/module-graph-ql/100.3.1.csv": "0880acada05802d73097bfd004537f7faf37f90e53e7e184b93187b5e5be376a",
         "db/packages/magento/module-graph-ql/100.3.2.csv": "8eec9d46d32af2400a5a6b415a1d891cb8a98c6027ac544bdf23b80218266f4a",
@@ -21125,6 +21126,8 @@
         "db/packages/magento/module-services-id-graph-ql-server/1.1.1.csv": "7fc70de64024f267529830575989f1171c0421b399e4e3a2598badffbb8ebc1c",
         "db/packages/magento/module-services-id-graph-ql-server/1.1.11.csv": "11909a77ae3097f93838042cc6f6a5261cc4251080e53ba2623d89b8b183da28",
         "db/packages/magento/module-services-id-graph-ql-server/1.1.12.csv": "b355294409158061ec377bacc9b461509d9636558160a83c797fd6e13835a06c",
+        "db/packages/magento/module-services-id-graph-ql-server/1.1.13.csv": "259843257ead78428865cb4163cb5d2ef16b130e0325257602fa37a7f60bd39a",
+        "db/packages/magento/module-services-id-graph-ql-server/1.1.14.csv": "59d9b47109e174807c23403c99215fe9fe50bda1cc6c0405157c6e8b0ce70783",
         "db/packages/magento/module-services-id-graph-ql-server/1.1.2.csv": "33e96b65fd8dee206f060d3d341f8351a12d5a179772632d65a440d78e7d453b",
         "db/packages/magento/module-services-id-graph-ql-server/1.1.3.csv": "07b9cf022c6408bfc10cb24903caf06b26b60621716f593696d258a0d69516d9",
         "db/packages/magento/module-services-id-graph-ql-server/1.1.4.csv": "8f146e04dec3d03b367ff6e131626e027160050e56f344a8e04f122e7ef3e864",
@@ -21142,6 +21145,7 @@
         "db/packages/magento/module-services-id-layout/1.1.0.csv": "8c350825dfe3cd6d644bbef97a96d603396a6c28f65b8f8bddba4472e9acb8c6",
         "db/packages/magento/module-services-id-layout/1.1.1.csv": "22e5aeafd6015f80ccec921dc684e2d9148ead3328e4266d219cfe2e41a48c34",
         "db/packages/magento/module-services-id-layout/1.1.10.csv": "f01094751cd99b0d67abea25f8d0dccb5d691f268ac78f3873e199161d74c63f",
+        "db/packages/magento/module-services-id-layout/1.1.11.csv": "a8ea819a2a71a0d6062ce2069fccee7070fbd61050d9da24ff9d75dea2c80cfc",
         "db/packages/magento/module-services-id-layout/1.1.2.csv": "bb6d00b7403f3ecd48bd0f33e9a361af163aa9887f078fd789cff644f17e0b84",
         "db/packages/magento/module-services-id-layout/1.1.3.csv": "4f2b278883ab39fceb3c83b2a3d7682f329cf42a2293fe089d73323699f9781b",
         "db/packages/magento/module-services-id-layout/1.1.4.csv": "0e67603db5f944d9a9db1d139ce6081bec5f93a3a5f373f25706a165c1c40e3b",
@@ -21184,6 +21188,7 @@
         "db/packages/magento/module-services-id/3.3.2.csv": "844275064b82653f56c9115efdb4bb16213031333ad77a2ea95acb2286849173",
         "db/packages/magento/module-services-id/3.3.4.csv": "0f14710a37361ae5b1c21f7f49f439339a463d9906ae466699a2ff232229b690",
         "db/packages/magento/module-services-id/3.3.5.csv": "51de0c419764f3adf0dd40a158294c46166ee526eadde3f1fdbf599581989f80",
+        "db/packages/magento/module-services-id/3.3.6.csv": "c77d1cf71e4f8ba5005baedcaf27323c21169161caca07d3a0eb638b140c2694",
         "db/packages/magento/module-shared-catalog-graph-ql/1.3.0-p1.csv": "268d72777b23758d3ce3d38b17bd16a70f516ca210dc07839aecb3c8c9442176",
         "db/packages/magento/module-shared-catalog-graph-ql/1.3.0-p2.csv": "507fceabd531a69bb47b98ee4e9b4a1fa7384a03e4ad30e240e9f538f783561a",
         "db/packages/magento/module-shared-catalog-graph-ql/1.3.0.csv": "86c75f478f7edf3b8369521bc5213daf609074340fe15b2db7b4c762297249b3",
@@ -24464,6 +24469,7 @@
         "db/packages/magento/services-connector/1.3.5.csv": "3bd4cb04e5e95df21177806d7c1be1298bf50e3f01e93685e61901f4b02b3b6c",
         "db/packages/magento/services-connector/1.3.6.csv": "fd3f375f20d7185cdf32af810ca04b9678a78e1e36902f85a0ab2be526fb2d2f",
         "db/packages/magento/services-connector/1.3.8.csv": "f0665f33b89414e0712a1f3aa50082315ff3685576e2fc7122964f94cc0427e3",
+        "db/packages/magento/services-connector/1.3.9.csv": "1251d48d6c52771eb814517bdc0d21f51bf70f30eb2e3f39757147d64aea2287",
         "db/packages/magento/theme-adminhtml-backend/100.0.2.csv": "c66c623e3c59e4d3304b4dbf193ab36847a52e97d35b61dfe6b9b1e2b7b68049",
         "db/packages/magento/theme-adminhtml-backend/100.0.3.csv": "212bd41dd3a554db8a3d205070afd9df34ce3889a75569ceb6ed07a8536c2570",
         "db/packages/magento/theme-adminhtml-backend/100.0.4.csv": "ecaf971210dbd698f79a86450e44174bb228b0934378175a426510bc61fc3a81",
