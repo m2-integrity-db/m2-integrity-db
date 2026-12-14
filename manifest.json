@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-10T20:27:47+00:00",
+    "generated_at": "2026-12-14T21:32:10+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24622,
-        "rows": 5802661
+        "package_files": 24625,
+        "rows": 5802891
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -15267,6 +15267,9 @@
         "db/packages/magento/module-out-of-process-shipping-methods/1.2.0.csv": "11af4eaff182fa11dcc5d54ded1ea49e2916aca166f47ba28997acddd0239abc",
         "db/packages/magento/module-out-of-process-shipping-methods/1.2.1.csv": "9b57662151afbd520f4fc5afa9c643ec4ee8258f0a3372a433299f1892068ce4",
         "db/packages/magento/module-out-of-process-shipping-methods/1.2.2.csv": "432e0111df50178f187a227612ff2147418fc1f23ae73291893f9e2c2e31b690",
+        "db/packages/magento/module-out-of-process-shipping-methods/1.3.0.csv": "21d4da1e2dc25992d4eae8559bbd85878d5d22b824fcddedd658ba7bf73e168b",
+        "db/packages/magento/module-out-of-process-shipping-methods/1.4.0.csv": "c2f225b75a93ed656669ea8399ac9157d88451723ea00ae06566cac566b2d4b8",
+        "db/packages/magento/module-out-of-process-shipping-methods/1.5.0.csv": "0a912705888d044670f4dae727cabfbf9d89b05d0c1d5861681649e0a2fc8447",
         "db/packages/magento/module-out-of-process-tax-management-test/0.2.0.csv": "f046ce87f2d01973c8af1abbabc300a903bb3075db26d70618eff66667d39b57",
         "db/packages/magento/module-out-of-process-tax-management-test/0.3.0.csv": "eae14af1349a784df56917aae05fe62a45d6393d54dd91eea660e48909bfc9d4",
         "db/packages/magento/module-out-of-process-tax-management-test/0.4.0.csv": "efd2d7f4478e8a1d91ad92db3aa44a999af8c820890417f1bd330cd853d57d6c",
