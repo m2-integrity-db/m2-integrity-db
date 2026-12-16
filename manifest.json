@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-16T01:17:29+00:00",
+    "generated_at": "2026-12-16T09:26:13+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24626,
-        "rows": 5803324
+        "package_files": 24628,
+        "rows": 5803699
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -2564,6 +2564,7 @@
         "db/packages/magento/module-aem-assets-integration/1.4.0.csv": "4742629733e64d7e5c0bbc7a437a2e4766fbb05b344d4faeaba0ac41f8e8ac85",
         "db/packages/magento/module-aem-assets-integration/1.4.1.csv": "b0fd906fd7cb3357f0a50b0d4eec577a1cbacb388f4533d24080d5216f9e8414",
         "db/packages/magento/module-aem-assets-integration/1.4.12.csv": "5dcc768d1a639e2a868200d406f93cde6da42d60b770f41bc1ece33b368f43fb",
+        "db/packages/magento/module-aem-assets-integration/1.4.13.csv": "744f7795893c192893163a52df9eb619734dde07d06fd213510056ec35f92470",
         "db/packages/magento/module-aem-assets-integration/1.4.2.csv": "7cb2dfd2a8571b6d1301e6335edb95ffeb86da6c85bf5a28a1826aacc55e392a",
         "db/packages/magento/module-aem-assets-integration/1.4.4.csv": "c6de3ee6c625c10cf472b9d574623ff851be6edcbaf3bb73757fc14eb6a30d94",
         "db/packages/magento/module-aem-assets-integration/1.4.6.csv": "ffcab7b9cc5800904f9828dc350c6932ec403eb77763c2f974e378530b4a6941",
@@ -2604,6 +2605,7 @@
         "db/packages/magento/module-aem-assets-pagebuilder/1.4.0.csv": "ec146abe6ead3c33717482e0d920c1886e1f88dab3d141b687c7ac26248f1d91",
         "db/packages/magento/module-aem-assets-pagebuilder/1.4.1.csv": "92c41e2855d2f686e75ebc21a54b9dafcc0d449c0d4a887bc80a704645c053e8",
         "db/packages/magento/module-aem-assets-pagebuilder/1.4.12.csv": "b832c20bc898f8209b76c45bf2166fb1535c86cfbe6ce86eb6d5f59bd14b1bb6",
+        "db/packages/magento/module-aem-assets-pagebuilder/1.4.13.csv": "47ad003006dc9028dcb72a9661a315a06d717deb601f479a25c809519349b694",
         "db/packages/magento/module-aem-assets-pagebuilder/1.4.2.csv": "c8ca486ac04f288517f3f09588f04fb6b04cc62f25c60f3b1725655a819a4dbe",
         "db/packages/magento/module-aem-assets-pagebuilder/1.4.4.csv": "de5a7e2c659930790587dc4e5feeeb000099484bdc5d6d239306db079b26ac46",
         "db/packages/magento/module-aem-assets-pagebuilder/1.4.6.csv": "61e8a06121d198d54573947fca40587aa29a7db3a669bea9dc674e6addd7e829",
