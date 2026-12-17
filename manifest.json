@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-17T00:40:37+00:00",
+    "generated_at": "2026-12-17T12:00:53+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24659,
-        "rows": 5804729
+        "package_files": 24660,
+        "rows": 5805478
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -1705,6 +1705,7 @@
         "db/packages/magento/magento2-functional-testing-framework/4.3.13.csv": "e3cef27f3a1b391f89c40bce797479196cdbf7b621f78bc9eb409a351141d349",
         "db/packages/magento/magento2-functional-testing-framework/4.3.14.csv": "47f047d7960f8279b9e6631892e4678422e636e015c2fecce5ed63d4179a0bca",
         "db/packages/magento/magento2-functional-testing-framework/4.3.15.csv": "cdc1dc8ba78a874b87d275287ffb3b48f98479ab76b6a98f2683803b500e101f",
+        "db/packages/magento/magento2-functional-testing-framework/4.3.16.csv": "8d14b47b98a0931d97ded30f7d1940aa9d031a858b868b79ad278ef4653e1113",
         "db/packages/magento/magento2-functional-testing-framework/4.3.2.csv": "cdbbcf7590c6a57daee2bd51372f8c7d1ab1de2c3cf79d53fdccf2e096efdc40",
         "db/packages/magento/magento2-functional-testing-framework/4.3.3.csv": "7d5458d332b37b1c1d9748be038b5e7613ee76a9463a8403d9fcb61d23d54cbe",
         "db/packages/magento/magento2-functional-testing-framework/4.3.4.csv": "82069945db1d590031b0d33bf894ee458c9e2e1c5ee6c4065fc183358974503a",
