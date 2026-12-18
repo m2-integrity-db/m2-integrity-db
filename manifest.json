@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-17T21:48:08+00:00",
+    "generated_at": "2026-12-18T11:45:22+00:00",
     "hash_algorithm": "sha256",
     "source_url_templates": {
         "ce": "https://mirror.mage-os.org/packages/{vendor}/{name}-{version}.zip",
@@ -177,8 +177,8 @@
         }
     },
     "totals": {
-        "package_files": 24661,
-        "rows": 5805596
+        "package_files": 24662,
+        "rows": 5805811
     },
     "files": {
         "db/packages/magento/adobe-ims/2.1.2-p1.csv": "ab6ac53afb70abd5a5248f3f291f7830e389b930135ed30be5b8742e806c0983",
@@ -1184,6 +1184,7 @@
         "db/packages/magento/magento-semver/8.0.0.csv": "0d6e4f5ae9d9f85d33635116de1122f0ec747668ddb86ab8c22a23c57079f943",
         "db/packages/magento/magento-semver/9.0.0.csv": "9def0ee88998b154e147b9117b8588895a1c9d6ee05c65acd30ba06c044e75cc",
         "db/packages/magento/magento-zf-db/3.21.0.csv": "bc1346aab1260ebf796459e5882316090b3a00718c35408bc134a57a9ef74537",
+        "db/packages/magento/magento-zf-db/3.22.1.csv": "007fbfe9e8da09d8cfcd83199ca075e684914bd727bad85a195e764a3b00a4c6",
         "db/packages/magento/magento-zf-mvc/1.0.0.csv": "9599c99f5dccee11035de6e1fdf775c15678df88b4739e4793a5792bad6ac6ea",
         "db/packages/magento/magento2-b2b-base/1.0.0.csv": "e23d7666bc2c117ffc83b16b35a8286e6b19751f12a5af3b7eebcf93f3b1165f",
         "db/packages/magento/magento2-b2b-base/1.0.1.csv": "aed999891a70f985e9c4333cc32511a2377c8d74745434ed9ce529a1ee38d356",
